@@ -6,12 +6,15 @@
 
 - `onebot v11`
 - `qq`
-  - 仅支持私域Bot
-  - Bot涉及的命令请自行报备
+  - 仅支持私域 Bot（公域 Bot 不支持聊天互通，命令或许可以使用）
+  - Bot 涉及的命令请自行报备
   - 互通消息涉及到主动推送，将占用一个主动推送子频道资格
 
-# 其他支持
+# 其他
 
 - 支持 [`ChatImage`](https://github.com/kitUIN/ChatImage)
-  - 将nonebot端配置项 `mc_qq_chat_image_enable` 设为 `true` 即可
-  - `Spigot` 仅需客户端安装 `MOD` 即可，`Fabric` 与 `Forge` 可能需要服务端也安装MOD。
+
+  - 将 nonebot 端配置项 `mc_qq_chat_image_enable` 设为 `true` 即可
+  - `Spigot` 仅需客户端安装 `MOD` 即可，`Fabric` 与 `Forge` 可能需要服务端也安装 MOD。
+
+- [常见问题](./6.常见问题.md)
