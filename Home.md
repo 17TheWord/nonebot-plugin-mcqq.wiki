@@ -1,8 +1,8 @@
-# 环境
+## 环境
 
 `Python-3.10`
 
-# 适配器支持
+## 适配器支持
 
 - `onebot v11`
 - `qq`
@@ -10,7 +10,13 @@
   - Bot 涉及的命令请自行报备
   - 互通消息涉及到主动推送，将占用一个主动推送子频道资格
 
-# 其他
+## 关于Rcon
+
+> [!warning]
+> Rcon可能有一定的使用门槛
+> 想要开启Rcon配置项，请首先对Minecraft Rcon有所了解
+
+## 其他
 
 - 支持 [`ChatImage`](https://github.com/kitUIN/ChatImage)
 
