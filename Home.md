@@ -17,4 +17,4 @@
   - 将 nonebot 端配置项 `mc_qq_chat_image_enable` 设为 `true` 即可
   - `Spigot` 仅需客户端安装 `MOD` 即可，`Fabric` 与 `Forge` 可能需要服务端也安装 MOD。
 
-- [常见问题](./6.常见问题.md)
+- [常见问题](https://github.com/17TheWord/nonebot-plugin-mcqq/wiki/6.%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
